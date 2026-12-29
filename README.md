@@ -54,9 +54,16 @@ OPENROUTER_MODEL=openrouter/free
 
 ### 3. Processar os dados e iniciar o painel
 
+Na primeira vez (ou sempre que atualizar a base de vendas), execute o pré-processamento:
+
 ```bash
 python src/preprocess.py
+```
+
+Para abrir a aplicação no navegador, execute:
+
+```bash
 streamlit run main.py
 ```
 
-Acesse no navegador o endereço exibido no terminal (geralmente `http://localhost:8501`).
+Acesse no navegador o endereço exibido no terminal (geralmente `http://localhost:8501`). Sempre que quiser usar o painel novamente, basta rodar o comando `streamlit run main.py` dentro da pasta do projeto.
